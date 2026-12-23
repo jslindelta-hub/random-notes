@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EP725 | 🍰（初版）｜Gooaye 股癌重點講義</title>
+<style>body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;color:#1a2a3a;line-height:1.75;background:#fff}h1{color:#0b2e59;font-size:28px;line-height:1.35}h2{color:#0b2e59;border-bottom:3px solid #0b2e59;padding-bottom:6px;margin-top:42px}h3{color:#14508c;margin-top:28px}h4{color:#14508c}.meta{color:#667}.box{background:#eef4fb;border-left:4px solid #14508c;padding:12px 16px;margin:12px 0;border-radius:6px}.warn{background:#fff4e5;border-left:4px solid #d98a00;padding:12px 16px;margin:12px 0}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}th{background:#e8f0f9;color:#0b2e59;text-align:left}th,td{border:1px solid #d5e0ec;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f7fafd}a{color:#14508c}.time{color:#667;font-size:14px}ul{padding-left:22px}li{margin:6px 0}.card{border:1px solid #d5e0ec;border-radius:10px;padding:16px;margin:14px 0}.card a{font-size:20px;font-weight:700;text-decoration:none}
+/* RWD responsive layout */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{width:100%;overflow-wrap:break-word}
+img,video,iframe{max-width:100%;height:auto}
+pre{overflow-x:auto;max-width:100%}
+@media (min-width:721px){body{font-size:17px}}
+@media (max-width:720px){
+ body{padding:18px 14px 48px;font-size:16px;line-height:1.7}
+ h1{font-size:23px}h2{font-size:20px;margin-top:32px}h3{font-size:17px;margin-top:22px}
+ .box,.warn,.card{padding:12px}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;font-size:14px}
+ tr{border:1px solid #d5e0ec;border-radius:10px;padding:6px 10px;margin:0 0 12px;background:#fff}
+ tr:first-child{display:none}
+ td{border:0;border-bottom:1px solid #e6eef7;padding:7px 2px;min-width:0}
+ td:last-child{border-bottom:0}
+ td::before{content:attr(data-label);display:block;font-weight:700;color:#0b2e59;font-size:13px;margin-bottom:2px}
+ .card a{font-size:18px}
+}
+@media (max-width:420px){
+ body{padding:14px 12px 40px}
+ h1{font-size:21px}h2{font-size:19px}
+ ul,ol{padding-left:20px}
+}
+/* Dark / light theme */
+:root{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+#theme-toggle{position:fixed;top:14px;right:14px;z-index:999;padding:8px 14px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+html[data-theme="dark"] body{background:#0f1722;color:#dce6f2}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#9fc6f2}
+html[data-theme="dark"] h2{border-bottom-color:#2f6fb3}
+html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#7fb0e6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .time{color:#93a7bd}
+html[data-theme="dark"] .box{background:#16283d;border-left-color:#4a90d9;color:#dce6f2}
+html[data-theme="dark"] .warn{background:#33270f;border-left-color:#d98a00;color:#f0e2c4}
+html[data-theme="dark"] th{background:#1b3350;color:#cfe4fb}
+html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:#2c425c}
+html[data-theme="dark"] tr:nth-child(even) td{background:#142236}
+html[data-theme="dark"] a{color:#8fc1f5}
+html[data-theme="dark"] .card{border-color:#2c425c;background:#121f30}
+html[data-theme="dark"] #theme-toggle{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media (max-width:720px){
+ #theme-toggle{top:10px;right:10px;padding:7px 12px;font-size:13px}
+ html[data-theme="dark"] tr{background:#121f30;border-color:#2c425c}
+ html[data-theme="dark"] td{border-bottom-color:#2c425c;background:transparent}
+ html[data-theme="dark"] td::before{color:#9fc6f2}
+}
+@media print{
+ #theme-toggle{display:none!important}
+ html[data-theme="dark"] body{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:#0b2e59!important}
+ html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#14508c!important}
+ html[data-theme="dark"] .box{background:#eef4fb!important;color:#1a2a3a!important}
+ html[data-theme="dark"] th{background:#e8f0f9!important;color:#0b2e59!important}
+ html[data-theme="dark"] td,html[data-theme="dark"] tr{background:#fff!important;color:#1a2a3a!important}
+ html[data-theme="dark"] a{color:#14508c!important}
+}
+</style>
+<style id="font-size-style">
+:root{--font-scale:1}
+html[data-font="small"]{--font-scale:.9}
+html[data-font="medium"]{--font-scale:1}
+html[data-font="large"]{--font-scale:1.15}
+html[data-font="xlarge"]{--font-scale:1.3}
+body{font-size:calc(16px*var(--font-scale))}
+@media(min-width:721px){body{font-size:calc(17px*var(--font-scale))}}
+h1{font-size:calc(28px*var(--font-scale));padding-right:0}
+h2{font-size:calc(24px*var(--font-scale))}
+h3{font-size:calc(19px*var(--font-scale))}
+h4{font-size:calc(16px*var(--font-scale))}
+table{font-size:calc(15px*var(--font-scale))}
+.card a,.card-title{font-size:calc(20px*var(--font-scale))}
+.meta,.time{font-size:calc(14px*var(--font-scale))}
+#toolbar{position:fixed;top:14px;right:14px;z-index:999;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#theme-toggle{position:static}
+#font-control{display:flex;align-items:center;gap:2px;padding:4px 6px;border-radius:999px;border:1px solid #b9cfe6;background:#eef4fb;color:#0b2e59;box-shadow:0 2px 8px rgba(11,46,89,.15)}
+#font-control button{border:0;background:transparent;color:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:4px 7px;border-radius:999px}
+#font-control button:disabled{opacity:.35;cursor:default}
+#font-label{font-size:13px;font-weight:600;min-width:2em;text-align:center}
+html[data-theme="dark"] #font-control{background:#1b3350;color:#dceeff;border-color:#35597f}
+@media(max-width:720px){
+ body{font-size:calc(16px*var(--font-scale));padding-top:64px}
+ h1{font-size:calc(23px*var(--font-scale))}h2{font-size:calc(20px*var(--font-scale))}h3{font-size:calc(17px*var(--font-scale))}
+ table{font-size:calc(14px*var(--font-scale))}
+ td::before{font-size:calc(13px*var(--font-scale))}
+ .card a,.card-title{font-size:calc(18px*var(--font-scale))}
+ #toolbar{top:10px;right:10px;gap:6px}
+ #font-control{padding:3px 4px}#font-control button{padding:3px 5px;font-size:13px}#font-label{font-size:12px;min-width:1.8em}
+ #theme-toggle{padding:7px 10px;font-size:13px}
+}
+@media(max-width:420px){h1{font-size:calc(21px*var(--font-scale))}h2{font-size:calc(19px*var(--font-scale))}}
+@media print{#toolbar{display:none!important}}
+</style>
+<script>(function(){try{var t=localStorage.getItem('gooaye-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<script>(function(){try{var f=localStorage.getItem('random-notes-font');if(['small','medium','large','xlarge'].indexOf(f)<0)f='medium';document.documentElement.setAttribute('data-font',f);}catch(e){document.documentElement.setAttribute('data-font','medium');}})();</script>
+</head><body>
+<div id="toolbar"><div id="font-control" aria-label="字體大小"><button id="font-minus" type="button" aria-label="縮小字體">A-</button><span id="font-label">中</span><button id="font-plus" type="button" aria-label="放大字體">A+</button></div><button id="theme-toggle" type="button" aria-label="切換深色或淺色主題">🌙 深色</button></div>
+<p><a href="index.html">← 回首頁</a></p><h1>EP725 | 🍰（初版）</h1>
+<p><strong>deClaude 之後誰掌握 AI：資安網通傳導與模型護城河的重新定價</strong></p>
+<p class="meta">Gooaye 股癌・2026-12-23・<a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/819a663c-e784-4af7-9bcb-0f4d80cc5a6b">原始節目</a></p>
+<div class="box"><strong>一句話結論：</strong>初版：孟恭加入 deClaude、停掉 Claude 訂閱，卻仍持有 Anthropic 部位並設嚴格移動停利，因為他不喜歡的是權力集中，不是 AI 本身；他對 AI 的信仰反而提高。盤面上主流只剩衛星與資安，資金沿著 SI、CPE、網通設備一路追到網通晶片，反應快但籌碼未必穩定。真正的結論落在護城河：模型可遷移、智慧可匯出之後，單一功能最危險，垂直整合加 Domain Knowledge 才有競爭力。</div>
+<h2>本集導讀</h2>
+<p>開場贊助後直接切入美國社群的 deClaude 風潮：越來越多人討伐 Anthropic，孟恭好奇聲量會不會打到它的 ARR。他說手上有研調資料，原本預期年底 ARR 九十到九十五 B、公司甚至預期一百多 B（二手），現在看起來有機會 miss，心裡甚至期待大 miss；但他手上仍有 Anthropic 持股，理由是軟體配置要選 Frontier Labs 就只有它，像半導體不能沒有台積電一樣，缺了會錯失 beta，所以用嚴格移動停利防跳空，信仰低、紀律先行。 <span class="time">（0–4 分）</span></p>
+<p>接著他把問題拉高到權力結構：Frontier Labs 算力掌握在別人手上、毛利受別人定價，為維持領先又必須不斷投資與釋放恐懼言論，是在刀口上賺錢的生意；但它若直接爆炸，美股三、四成以上、台股五、六成以上與 AI 高度相關的部位會一起陪葬，所以最好是 OpenAI、Gemini 等巨頭平滑接手流量。他批評部分民主黨議員一邊抵制黃仁勳與 Hugging Face、一邊力挺主張集中控管模型的 Anthropic，邏輯打架，並主張 open source、open model，呼籲用得到替代品的人加入 deClaude。 <span class="time">（4–11 分）</span></p>
+<p>盤面段落指出主流只剩衛星與資安，美股資安與軟體不錯但帶不動大盤；台股資金衝進 CPE 與網通晶片，CPE 是第一層直覺，晶片要跳一層思考：銀行出事後企業先找 SI 與資安方案商升級 Wi-Fi、Switch 與端點，再轉向網通廠下單，庫存降下來後才向晶片廠採購，美國代表 Marvell、台灣資金衝瑞昱與達發。他提醒盤面不好、多頭選項少時就會出標股，這些籌碼進來的原因可能只是沒得選，拉不動就瘋狂丟，中大型部位一檔兩三百張賣出可能把自己砸掉。 <span class="time">（11–17 分）</span></p>
+<p>即使停掉 Claude，他對 AI 的信仰反而大幅增加，並分享買 Grok Ultra 年費的體驗：加總約六萬多台幣一年（實際新增支出較少），把酒窖清單丟給它判斷適飲與搭配、找 Pétrus 的平替，準確度讓他願意付錢。他強調先用自己懂的領域測模型準度，再拿去問法遵、開店等未知領域，否則 garbage in garbage out；Grok bot 還能拉群組分工，有人看數字、有人做質化分析、有人找社群八卦，最後統整，並幫他設定每月營收追蹤，等於六萬塊請了一個投資研究助理。 <span class="time">（17–24 分）</span></p>
+<p>由體驗推到護城河：模型會記住偏好與工作風格，Gemini 還教你把累積的智慧匯出、搬到下一個模型，遷移越容易，單純賣模型的護城河越可疑；單一功能 SaaS 最容易被 AI 打爆，只做模型交付同樣危險，必須自己掌握算力、選一個垂直領域深耕用戶信賴與資料庫。他也提到海外券商報告稱成長股 rolling P/E 已低於價值股（二手、待查），盤不好時更要回到生活體驗問：我還回得去沒有這個科技的時候嗎？同時警惕自己是 hardcore 用戶，別人未必願意付費。 <span class="time">（24–31 分）</span></p>
+<p>Q&amp;A 先談 Every step counts：聽眾從馬拉松體會每一步、每次休息與偷懶都是累積，孟恭認同現在的狀態看得出過去做了什麼，盤中還能 very chill 的交易者靠的是策略與長期修煉，對外送員友善也是修煉的結果，沒有一件事是偶然。接著祝福即將迎接女兒的聽眾，談天使寶寶不該是被嚴格壓抑出來的安靜，他欣賞孩子能跟父母表達不滿、甚至沒大沒小，因為那代表關係平等、孩子不害怕溝通，權威不該拿來壓人。 <span class="time">（31–39 分）</span></p>
+<p>市場問答提醒：當連自稱看不懂股票的人都注意到資安硬體、網通與 IPC，初步回檔可能就在附近，資金不是開始轉入，而是已經轉進一陣子；產業趨勢像五年線、十年線慢慢往上，股價卻可能先噴百分之百、跌爆、再噴百分之二百，方向對不代表買點對。另一位聽眾七月下殺淨值大掉又與女友分手，他說盤不好淨值掉正常，要跟大盤或電子、半導體 benchmark 比，不要把情緒帶給伴侶，若滿倉影響生活就降到五成、兩成，找到祥和的水位，並推薦塔雷伯、Howard Marks 與 Peter Lynch 的書。 <span class="time">（39–46 分）</span></p>
+<p>最後是輕鬆收尾：聽眾更正烈咬陸鯊是六百族準神、神奧冠軍王牌，不是冷門寶可夢，孟恭自嘲像老人家有代溝；另一位完成第一場半馬、練跑半年肌肉量幾乎沒變而體脂掉不少，他同意肌力與有氧各有好處、不可取代，自己一週功能訓練三、四天，心肺靠網球與跑步。談到濫用救護車與武嶺亂停車，他主張使用者付費與重罰，成本太低才會亂來，罰六千還要上課之後，不讓行人就明顯改善，不相信光靠呼籲。 <span class="time">（46–51 分）</span></p>
+<h2>大盤觀點</h2>
+<p><strong>立場：</strong>謹慎</p>
+<p>孟恭本集參與度很低、自稱旁觀者：主流只剩衛星與資安，量體不大且籌碼未必穩定，鳥盤容易出標股；他不追漲了三、五根的題材，也提醒全市場都注意到時初步回檔可能在附近。對 AI 本身信仰提高，但對單一 Frontier Lab 與單一功能軟體謹慎，部位用移動停利與祥和水位控管，方向對仍要等價格與營收驗證。</p>
+<h2>重點整理</h2>
+<div class="box"><strong>不喜歡也要持有，用紀律代替信仰</strong><br>他加入 deClaude、停訂閱，卻保留 Anthropic 部位並設嚴格移動停利：配置上缺了 Frontier Labs 會錯失 beta，但信仰低，所以狀況不對就立刻離場。</div>
+<div class="box"><strong>Frontier Labs 是刀口上的生意</strong><br>算力在別人手上、毛利被定價牽制，又必須不停投資與釋放恐懼言論維持領先；他期待權力平滑轉移到巨頭與 open model，而不是一家爆炸拖垮全市場。</div>
+<div class="box"><strong>資安傳導：SI→CPE→網通→晶片</strong><br>企業先找 SI 與方案商升級設備，網通廠接到標案與訂單，庫存下降後才向 Marvell、瑞昱、達發等晶片廠下單；市場反應超快，但進場籌碼可能只是沒得選。</div>
+<div class="box"><strong>模型可遷移，護城河要垂直整合</strong><br>智慧能匯出、模型能搬家後，單一功能 SaaS 與純模型交付最危險；越把垂直整合與 Domain Knowledge 包成一整套，競爭力越強。</div>
+<div class="box"><strong>用生活體驗驗證科技，再看估值</strong><br>先用懂的領域測 AI 準度，問自己回不回得去沒有這科技的時候，同時承認 hardcore 用戶的付費意願不代表大眾。</div>
+<div class="box"><strong>祥和水位比預測更重要</strong><br>淨值掉要跟 benchmark 比；若持倉影響家人與生活，就從滿倉降到五成、兩成，找到能祥和的水位。</div>
+<h2>主題一：deClaude 與 AI 權力——不喜歡 Anthropic，為什麼還要持有</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">deClaude</td><td data-label="分類">事件／社群運動</td><td data-label="一句話">2026 年 12 月下旬美國社群抵制 Anthropic、取消 Claude 訂閱的風潮，源於其限制模型協助預訓練研究的政策爭議。</td></tr><tr><td data-label="關鍵詞">ARR</td><td data-label="分類">財務口徑</td><td data-label="一句話">年化經常性收入，把近期月度或 28 天用量年化推估的收入速度，不等於全年實際營收。</td></tr><tr><td data-label="關鍵詞">Frontier Labs</td><td data-label="分類">產業角色</td><td data-label="一句話">站在模型能力最前沿的實驗室型公司，靠持續訓練與發布新模型維持領先。</td></tr><tr><td data-label="關鍵詞">beta</td><td data-label="分類">投資概念</td><td data-label="一句話">跟著整體市場或產業一起漲跌的那部分報酬，缺了龍頭就可能整段錯失。</td></tr><tr><td data-label="關鍵詞">移動停利</td><td data-label="分類">部位紀律</td><td data-label="一句話">股價上漲時停利點跟著往上移，跌破就出場，用紀律代替信仰。</td></tr><tr><td data-label="關鍵詞">open model</td><td data-label="分類">產品／架構</td><td data-label="一句話">權重或程式可被外界取得、部署與改造的模型，權力不集中在單一公司。</td></tr></table>
+<h3>恐怖平衡：誰爆炸、誰陪葬、誰接手</h3><ul>
+<li style="margin-left:0px">Anthropic／Frontier Labs：掌握模型與用戶流量，但算力與定價受制於人</li>
+<li style="margin-left:24px">若直接爆炸：美股三、四成以上、台股五、六成以上 AI 相關部位一起受衝擊（節目估計）</li>
+<li style="margin-left:24px">平滑轉移：OpenAI、Gemini 等巨頭與 open model 接手 deClaude 流量</li>
+<li style="margin-left:48px">投資含義：持有但設移動停利，期待它被慢慢淘汰而非瞬間引爆</li>
+</ul>
+<h3>名詞卡：ARR 與 miss</h3>
+<p><strong>生活比喻：</strong>像用最近一個月的車速推估全年里程，油門一鬆，推估就跟著掉。</p>
+<p><strong>在產業鏈的位置：</strong>在模型公司估值裡是最被盯的成長速度指標，連接訂閱、API 用量與雲端額度消耗。</p>
+<p><strong>容易搞混：</strong>ARR 不是全年營收，也不是獲利；年底用量受假期與雲端額度到期影響，口徑要先問清楚。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>節目轉述研調：原本預期年底 ARR 九十到九十五 B、公司預期一百多 B，現在有機會 miss（二手，約 1–2 分）；公開二手報導亦稱 11 月底約八十九到九十一 B、目標一百至一百一十 B，未經公司證實。</li><li>以後看到 ARR 數字，先問三件事：年化窗口多長、訂閱與用量各佔多少、是不是被到期額度灌水。</li><li>deClaude 的實際取消量沒有公開可驗證數字，聲量不等於收入衝擊，要等公司揭露或財報。</li></ul>
+<h3>名詞卡：恐怖平衡</h3>
+<p><strong>生活比喻：</strong>像大樓裡最大的承重柱，你不喜歡它的設計，也不能希望它今晚就倒。</p>
+<p><strong>在產業鏈的位置：</strong>連接單一公司風險與指數權重：AI 相關部位佔美股、台股比重高，個股事件會變成系統事件。</p>
+<p><strong>容易搞混：</strong>持有不等於看好；這是曝險管理，不是信仰表態。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：他說就算只買大盤，Anthropic 爆炸也是一起死，因為美股約三、四成以上、台股五、六成以上與 AI 高度相關（約 3–4 分，節目估計、待查）。</li><li>以後評估避險，先算自己組合裡 AI 相關曝險佔多少，再決定要不要用龍頭部位對沖 beta。</li></ul>
+<h3>名詞卡：open source／open model</h3>
+<p><strong>生活比喻：</strong>像把菜譜公開，大家都能煮、都能改；閉源則是只有一家餐廳能決定誰可以吃。</p>
+<p><strong>在產業鏈的位置：</strong>在 AI 供應鏈的模型層，決定開發者生態、部署成本與權力分配。</p>
+<p><strong>容易搞混：</strong>開源不等於免費訓練，也不等於沒有商業模式；賣的是算力、服務與整合。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>他的論點是 AI 可能影響經濟甚至戰爭，模型掌握在少數人手上更不健康（約 8–9 分）。</li><li>觀察指標：open model 在企業部署的市佔、巨頭是否持續釋出可用權重、開發者遷移成本是否下降。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「我現在越來越覺得 Frontier Labs 他們不是一個很好的生意。」 <span class="time">（約 3 分）</span><br>算力在別人手上、毛利被定價牽制，又要不停投資與釋放恐懼言論維持領先，是刀口上的生意。
+<br>同一句話也解釋他為何持有卻設嚴格移動停利：參與 beta，不等於相信商業模式。
+</div>
+<div class="box">「這些 AI 的模型如果說掌握在少部分人手裡，其實對大家來講一定是更不健康的東西。」 <span class="time">（約 9 分）</span><br>他支持 open source 與 open model，反對由一家公司決定誰能用、用多深。
+<br>與他批評政治人物一邊喊平權、一邊力挺集中控管的邏輯打架互相呼應。
+</div>
+<div class="box">「只要盤面都還是有故事的存在，都是好的。」 <span class="time">（約 17 分）</span><br>即使主流狹窄，只要還有題材在發酵，市場就不算死水；但故事存在不等於籌碼穩定。
+<br>下一段他立刻提醒標股籌碼拉不動就丟，樂觀與紀律要同時存在。
+</div>
+<h3>拼故事</h3>
+<ol><li>Anthropic 限制模型協助預訓練研究的政策引發 deClaude，社群聲量大到可能影響訂閱與 ARR 預期。</li><li>孟恭加入抵制、停訂閱，但配置上仍持有 Anthropic，用移動停利管理低信仰部位。</li><li>他認為 Frontier Labs 商業模式受制於算力與定價，長期希望巨頭與 open model 平滑接手。</li><li>因為 AI 曝險佔指數比重高，最壞情境不是一家公司倒，而是全市場一起陪葬，所以期待慢慢淘汰而非爆炸。</li></ol>
+<p><strong>孟恭的態度：</strong>對 Anthropic 的價值觀與集中控管明確反感，對 AI 本身信仰反而提高；投資上不做道德表態，持有加紀律，期待大 miss 與權力轉移，但不希望它瞬間引爆拖垮所有人。</p>
+<p><strong>為什麼這段重要：</strong>這段把價值觀、產品選擇與部位管理拆開：可以不用它的產品、批評它的政策，同時承認指數曝險的現實。常見誤解是把 deClaude 聲量直接等同收入崩塌，或把持有解讀成看好。</p>
+<h2>主題二：資安與網通傳導——鳥盤出標股，錢沿著供應鏈往上追</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">CPE</td><td data-label="分類">產品／架構</td><td data-label="一句話">放在客戶端的小型網通設備，如家用或企業端的路由器、基地台與閘道器。</td></tr><tr><td data-label="關鍵詞">SI（系統整合商）</td><td data-label="分類">產業角色</td><td data-label="一句話">幫企業把軟硬體、防毒與資安方案整合成一套交付的在地業者。</td></tr><tr><td data-label="關鍵詞">AES-256</td><td data-label="分類">產品／架構</td><td data-label="一句話">256 位元對稱加密，廣泛用於傳輸加密；不等於後量子非對稱加密 PQC。</td></tr><tr><td data-label="關鍵詞">PQC</td><td data-label="分類">產品／架構</td><td data-label="一句話">後量子密碼，換掉未來可能被量子電腦破解的 RSA 與橢圓曲線等非對稱加密。</td></tr><tr><td data-label="關鍵詞">標股</td><td data-label="分類">市場現象</td><td data-label="一句話">盤面沒方向、選項少時，資金集中炒作少數題材股的現象。</td></tr><tr><td data-label="關鍵詞">payload</td><td data-label="分類">產業指標</td><td data-label="一句話">衛星能搭載的有效載荷量，決定能放多少設備與通訊容量。</td></tr></table>
+<h3>資安升級的訂單傳導鏈</h3><ul>
+<li style="margin-left:0px">企業／銀行：資安事件後被迫檢視防護，找 SI 與方案商</li>
+<li style="margin-left:24px">SI／資安方案商：升級 Wi-Fi、Switch、端點，整包交付收溢價</li>
+<li style="margin-left:48px">網通廠／CPE：接標案與設備訂單，Wi-Fi 7／8 設備先受惠</li>
+<li style="margin-left:72px">網通晶片：庫存下降後向 Marvell、瑞昱、達發等下單</li>
+</ul>
+<h3>名詞卡：AES-256 不等於 PQC</h3>
+<p><strong>生活比喻：</strong>AES 像把信件鎖進保險箱，PQC 換的是寄信時交換鑰匙的方法；兩件事不同層。</p>
+<p><strong>在產業鏈的位置：</strong>在網通晶片與 CPE 的規格表上，AES-256 是傳輸加密能力，PQC 處理金鑰交換與簽章。</p>
+<p><strong>容易搞混：</strong>節目明說 Wi-Fi 7／8 的 AES-256 不是嚴格 NIST 定義的 PQC，只能透過軟體或韌體加強達到部分防護效果。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>公開研究指出 PQC 換的是 RSA 與橢圓曲線，金鑰與簽章變大，伺服器與晶片要多花記憶體與運算，有些設備因此要加加速卡（二手整理，2026-12-22）。</li><li>以後看到 PQC 概念股，先問它賣的是加密設備、身分認證、網通設備還是晶片 IP，落在哪一層、訂單何時到。</li></ul>
+<h3>名詞卡：鳥盤與標股</h3>
+<p><strong>生活比喻：</strong>像餐廳只剩兩道菜，所有客人擠去點同一道，不代表那道菜突然變好吃。</p>
+<p><strong>在產業鏈的位置：</strong>在市場微結構層：多頭選項少、資金沒地方去，就集中衝進少數看得懂的題材。</p>
+<p><strong>容易搞混：</strong>股價反應快不等於基本面已驗證；進場的人可能只是沒得選，拉不動就丟。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句佐證：「鳥盤會出什麼？出標股。」（約 15 分）</li><li>他提醒主流股量體不大，一檔買兩三百張，賣出時可能自己把自己砸掉（約 17 分）；部位大小要先對照流動性。</li></ul>
+<h3>名詞卡：五年線、十年線 vs 股價</h3>
+<p><strong>生活比喻：</strong>產業像慢慢爬坡的登山步道，股價像纜車，一下衝頂、一下墜回半山。</p>
+<p><strong>在產業鏈的位置：</strong>連接產業趨勢與股價節奏：趨勢對，買點仍可能錯。</p>
+<p><strong>容易搞混：</strong>方向正確不等於現在便宜；營收兌現時股價可能早就漲完。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>Q&amp;A 原句概念：產業慢慢往上，股價可能先噴 100%、跌爆、再噴 200%，最後跟著趨勢線跑（約 40 分）。</li><li>以後追題材，先分開寫：趨勢證據是什麼、股價已反應多少、營收何時驗證。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「鳥盤會出什麼？出標股。」 <span class="time">（約 15 分）</span><br>盤整或沒方向的盤，多頭選項少，資金集中炒少數題材，反應快但籌碼不穩。
+<br>與 Q&amp;A 提醒全市場都注意到時初步回檔可能在附近，是同一邏輯的兩面。
+</div>
+<div class="box">「大家進來的原因可能不是想要買了等發酵，他可能拉一拉拉不動，他開始瘋狂的丟。」 <span class="time">（約 17 分）</span><br>標股籌碼的持有理由薄弱，流動性風險高，中大型部位尤其要小心。
+</div>
+<h3>拼故事</h3>
+<ol><li>資安事件與後量子議題讓企業被迫檢視防護，先找 SI 與方案商整包升級。</li><li>SI 轉向網通廠下單，CPE 與 Wi-Fi 7／8 設備成為第一層受惠者，台股資金立刻衝進。</li><li>網通廠庫存下降後向晶片廠採購，市場再跳一層追 Marvell、瑞昱、達發等網通晶片。</li><li>但盤面選項少使籌碼集中又不穩，題材已被全市場注意時，初步回檔風險上升。</li></ol>
+<p><strong>孟恭的態度：</strong>認同傳導邏輯與產業方向，覺得市場反應效率高、大家有在做研究；但他自己在國外、參與度低，不追已漲多標的，並反覆提醒流動性與籌碼穩定度。</p>
+<p><strong>為什麼這段重要：</strong>這段示範如何把題材拆成傳導鏈再逐層驗證，而不是看到關鍵字就買。常見誤解是把 AES-256 當 PQC、把股價反應當訂單證據。</p>
+<h2>主題三：AI 工具的護城河——模型可搬家之後，垂直整合加 Domain Knowledge</h2>
+<h3>關鍵詞導讀</h3><table><tr><th>關鍵詞</th><th>分類</th><th>一句話</th></tr><tr><td data-label="關鍵詞">Domain Knowledge</td><td data-label="分類">商業模式／產業指標</td><td data-label="一句話">對某個垂直領域的深度知識、資料與工作流程理解，是 AI 產品差異化的來源。</td></tr><tr><td data-label="關鍵詞">垂直整合</td><td data-label="分類">商業模式／產業指標</td><td data-label="一句話">把算力、模型、應用與通路包成一整套自己掌握，減少被單一環節卡住。</td></tr><tr><td data-label="關鍵詞">智慧匯出／遷移</td><td data-label="分類">產品／架構</td><td data-label="一句話">把模型記住的偏好、指令與工作風格搬到另一個模型，降低換供應商成本。</td></tr><tr><td data-label="關鍵詞">單一功能 SaaS</td><td data-label="分類">商業模式／產業指標</td><td data-label="一句話">只解決一個小功能的軟體，最容易被通用 AI 直接取代。</td></tr><tr><td data-label="關鍵詞">hardcore 用戶</td><td data-label="分類">市場現象</td><td data-label="一句話">願意花大錢、用最深的重度用戶，其付費意願不代表大眾。</td></tr><tr><td data-label="關鍵詞">rolling P/E</td><td data-label="分類">財務口徑</td><td data-label="一句話">以滾動期間獲利計算的本益比，用來看估值相對歷史與其他族群的位置。</td></tr></table>
+<h3>護城河強弱：從單點功能到整套整合</h3><ul>
+<li style="margin-left:0px">最危險：單一功能 SaaS、只交付模型的供應商</li>
+<li style="margin-left:24px">中間：有模型加應用，但算力與通路受制於人</li>
+<li style="margin-left:48px">最強：垂直整合包起來的一整套 Domain Knowledge、資料庫與用戶信賴</li>
+</ul>
+<h3>名詞卡：智慧匯出與遷移成本</h3>
+<p><strong>生活比喻：</strong>像搬家時能把整間房的佈置一鍵複製到新家，舊房東就留不住你。</p>
+<p><strong>在產業鏈的位置：</strong>在模型供應商與用戶之間，決定黏著度與定價權。</p>
+<p><strong>容易搞混：</strong>模型記住偏好不等於護城河；能被匯出的記憶，反而降低護城河。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>他肯定 Gemini 教用戶把智慧匯出、倒到下一個模型，是 deClaude 後最強的行銷文案之一（約 25 分）。</li><li>以後評估 AI 公司，先問用戶搬走的成本是什麼：資料、流程整合、還是只是習慣。</li></ul>
+<h3>名詞卡：用懂的領域測模型</h3>
+<p><strong>生活比喻：</strong>像面試助理先出你會的題目，答得好不好，立刻知道能不能交辦未知任務。</p>
+<p><strong>在產業鏈的位置：</strong>在用戶採用層，決定信任建立與付費意願。</p>
+<p><strong>容易搞混：</strong>一般問題答得流暢不等於專業準確；他用紅酒、遊戲、電影等熟悉領域驗證。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>他把酒窖清單丟給 Grok 判斷適飲與搭配，並找 Pétrus 平替，測試後覺得味道對，才願意付年費（約 23–24 分，個人體驗）。</li><li>法遵、開店等關鍵問題不能交給不知實力的模型，garbage in garbage out（約 20 分）。</li></ul>
+<h3>名詞卡：祥和水位</h3>
+<p><strong>生活比喻：</strong>像調整水龍頭到不燙手的溫度，部位大小要能讓生活正常運轉。</p>
+<p><strong>在產業鏈的位置：</strong>在個人部位管理層，連接風險承受度與生活品質。</p>
+<p><strong>容易搞混：</strong>降部位不是看空，是讓自己能長期留在市場裡。</p>
+<p><strong>深一層（以後怎麼用）：</strong></p><ul><li>原句概念：滿倉影響家人就降到五成、還影響就兩成，降到很祥和的狀態附近就是適合的水位（約 45 分）。</li><li>淨值掉要跟大盤或電子、半導體 benchmark 比，不要只跟自己的高點比（約 42–43 分）。</li></ul>
+<h3>放回原句</h3>
+<div class="box">「越是把垂直整合包起來，一整套有 Domain Knowledge 的東西，它才會有最強大的競爭力。」 <span class="time">（約 27 分）</span><br>模型可遷移後，單點功能沒有護城河，整套整合加領域知識才留得住用戶。
+<br>與他批評 Frontier Labs 只做模型交付同樣危險，互相呼應。
+</div>
+<div class="box">「我現在有沒有辦法回到沒有這個科技的時候？」 <span class="time">（約 29 分）</span><br>用生活依賴度驗證科技價值，再從中找投資機會，而不是只看股價。
+<br>他同時提醒自己可能是 hardcore 用戶，別人未必願意付費。
+</div>
+<h3>拼故事</h3>
+<ol><li>他停掉 Claude、改買 Grok Ultra，用紅酒與研究助理等熟悉場景驗證模型真的能幫上忙。</li><li>Gemini 教用戶匯出智慧、遷移模型，顯示換供應商成本正在快速下降。</li><li>遷移越容易，純模型與單一功能軟體的護城河越薄，必須掌握算力並深耕垂直領域。</li><li>盤不好時回到生活體驗與估值位置思考，並用祥和水位管理部位，才能長期參與。</li></ol>
+<p><strong>孟恭的態度：</strong>對 AI 支出毫不手軟、信仰提高，願意為真的好用的工具付六萬年費；但對沒有整合與領域知識的公司保持懷疑，並承認自己的 hardcore 體驗可能扭曲判斷。</p>
+<p><strong>為什麼這段重要：</strong>這段把產品體驗轉成產業判斷框架：先驗證需求真假，再看護城河在哪。常見誤解是把個人愛用直接等同公司會賺錢，或把模型排行榜當護城河。</p>
+<h2>提及標的與看法</h2><table><tr><th>標的</th><th>看法</th></tr><tr><td data-label="標的">Anthropic</td><td data-label="看法">加入 deClaude 停訂閱，但仍持有部位並設移動停利；年底 ARR 九十至九十五 B、公司預期一百多 B 為節目轉述研調（二手），有機會 miss。</td></tr><tr><td data-label="標的">Grok／Grok bot</td><td data-label="看法">買 Ultra 年費約六萬多台幣，肯定其研究助理、群組分工與熟悉領域的準確度；屬個人體驗，非財務驗證。</td></tr><tr><td data-label="標的">Gemini（Google）</td><td data-label="看法">肯定其教用戶匯出智慧、遷移到其他模型的行銷與產品設計，並希望巨頭接手 deClaude 流量。</td></tr><tr><td data-label="標的">Marvell</td><td data-label="看法">美國 enterprise 網通晶片代表，資安升級傳導的晶片層。</td></tr><tr><td data-label="標的">瑞昱（2379）</td><td data-label="看法">台灣資金快速衝進的網通晶片股；節目未給營收驗證，屬題材傳導。</td></tr><tr><td data-label="標的">達發（6526）</td><td data-label="看法">因 50G PON 支援 AES-256 被資金買進；AES-256 不等於嚴格 NIST PQC。</td></tr><tr><td data-label="標的">Cisco</td><td data-label="看法">聽眾提問資安硬體時提及，主持人未展開個股判斷，重點在題材已被全市場注意。</td></tr><tr><td data-label="標的">NBIS（Nebius）</td><td data-label="看法">Q&amp;A 中作為不賣不操作也是一種選擇的例子，未給新判斷。</td></tr></table>
+<h2>延伸閱讀：對應到公司</h2><p>這是產業地圖，不是買進名單。</p>
+<h3>主題一：deClaude 與 AI 權力</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">Frontier Labs（模型層）</td><td data-label="在做什麼">訓練與發布前沿模型，靠訂閱與 API 用量收費，算力受制於雲端與晶片供應</td><td data-label="美股代表">Anthropic、OpenAI（推論）</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">巨頭平台</td><td data-label="在做什麼">以雲端、通路與生態接手遷移流量，模型只是整套服務的一環</td><td data-label="美股代表">Google（Gemini）、Microsoft（推論）</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">開源生態</td><td data-label="在做什麼">釋出可部署權重與工具，讓開發者自行整合，權力分散</td><td data-label="美股代表">Hugging Face（節目提及）</td><td data-label="台股代表">—</td></tr></table>
+<h3>主題二：資安與網通傳導</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">SI／資安方案商</td><td data-label="在做什麼">幫企業清查加密、升級設備與端點，整包交付收溢價</td><td data-label="美股代表">—</td><td data-label="台股代表">精誠、中華資安（推論）</td></tr><tr><td data-label="環節">CPE／網通設備</td><td data-label="在做什麼">供應 Wi-Fi 7／8 路由器、小型基地台與交換器，接企業標案</td><td data-label="美股代表">Cisco（聽眾提及）</td><td data-label="台股代表">啟碁、合勤控（推論）</td></tr><tr><td data-label="環節">網通晶片</td><td data-label="在做什麼">供應乙太網路、PON 與 Wi-Fi 晶片，庫存下降後接到補貨訂單</td><td data-label="美股代表">Marvell</td><td data-label="台股代表">瑞昱（2379）、達發（6526）</td></tr><tr><td data-label="環節">PQC 加密與 IP</td><td data-label="在做什麼">提供後量子加密卡、簽章驗證與安全矽智財，落點在設備與晶片設計</td><td data-label="美股代表">—</td><td data-label="台股代表">普鴻、力旺（推論）</td></tr></table>
+<h3>主題三：AI 工具護城河</h3><table><tr><th>環節</th><th>在做什麼</th><th>美股代表</th><th>台股代表</th></tr><tr><td data-label="環節">模型加應用整合</td><td data-label="在做什麼">把模型、群組協作、記憶與工作流程包成研究助理型產品</td><td data-label="美股代表">xAI（Grok）、Google（Gemini）</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">單一功能 SaaS</td><td data-label="在做什麼">只做一個小功能，最容易被通用 AI 取代，定價權最弱</td><td data-label="美股代表">—</td><td data-label="台股代表">—</td></tr><tr><td data-label="環節">垂直領域應用</td><td data-label="在做什麼">深耕法務、商務等領域的資料庫與用戶信賴，建立遷移成本</td><td data-label="美股代表">—</td><td data-label="台股代表">—</td></tr></table>
+<h2>把點連成線</h2>
+<h3>A. 一條主軸</h3><p>三個主題其實是同一條線：AI 的價值正在從單點能力往整套整合移動。deClaude 顯示用戶可以搬家，資安傳導顯示訂單沿著整合商往設備與晶片走，Grok 體驗顯示願意付費的是能嵌入工作流程的整套工具；誰只站在單一環節，誰就最容易被取代或被定價卡住。</p>
+<h3>B. 瓶頸 → 解法 → 新瓶頸</h3><ul><li>瓶頸：Frontier Labs 算力與定價受制於人 → 解法：巨頭與 open model 接手流量 → 新瓶頸：整合者要證明自己不是下一個單點功能（進行中，受惠巨頭與開源生態，受害純模型商）。</li><li>瓶頸：企業加密與設備老舊、資安事件頻傳 → 解法：SI 整包升級 CPE 與網通設備 → 新瓶頸：晶片供應與庫存補貨節奏，以及題材股價已先反應（進行中，受惠網通與晶片，受害追高者）。</li><li>瓶頸：模型智慧可匯出、遷移成本下降 → 解法：垂直整合加 Domain Knowledge 與資料庫 → 新瓶頸：hardcore 用戶的付費意願能否擴散到大眾（預測，受惠整合型平台）。</li><li>瓶頸：盤面選項少、標股籌碼不穩 → 解法：用流動性與祥和水位控管部位 → 新瓶頸：趨勢兌現時股價可能已漲完（已發生，紀律者受惠）。</li></ul>
+<h3>C. 跨集連線</h3><ul><li>EP724（2026-12-19，二手筆記）：他因出國提早把部位放平、強度放低，本集延續旁觀者姿態，參與度低、不追標股，紀律一致。</li><li>EP724 談資安時已拆解 1Password 與幣安事件、後量子密碼與換機潮，本集進一步把傳導鏈推到 CPE 與網通晶片，並提醒題材已被全市場注意。</li><li>EP724 說今年題材丟出來就立刻發酵，本集的 CPE 與晶片反應超快正是同一現象的延續，但他開始強調籌碼不穩的代價。</li></ul>
+<h3>D. 如果成立，還必須看到什麼？</h3>
+<p>核心判斷：AI 價值往垂直整合與 Domain Knowledge 移動，單點模型與單一功能軟體護城河變薄。</p>
+<ul><li>看到巨頭與 open model 持續接手遷移流量，且企業部署市佔上升，而非只有社群聲量。</li><li>看到資安訂單從 SI、CPE 實際傳導到網通廠與晶片廠的營收，而非只有股價先噴。</li><li>看到整合型 AI 工具的付費從 hardcore 用戶擴散到一般企業與消費者，續約率撐得住。</li></ul>
+<p>反證條件：若 Anthropic ARR 仍達一百多 B 且取消量可忽略、純模型商毛利與定價權反而擴大，或資安題材營收遲遲不兌現而股價先崩，則本集判斷要下修；ARR 與取消量目前都缺公司正式揭露。</p>
+<h2>用數字看懂</h2>
+<h3>ARR miss 有多大：九十幾 B 對一百多 B</h3>
+<table><tr><th>情境</th><th>ARR（十億美元）</th><th>相對 100 B</th></tr><tr><td data-label="情境">研調預期下緣</td><td data-label="ARR（十億美元）">90</td><td data-label="相對 100 B">-10%</td></tr><tr><td data-label="情境">研調預期上緣</td><td data-label="ARR（十億美元）">95</td><td data-label="相對 100 B">-5%</td></tr><tr><td data-label="情境">公司預期（節目說法）</td><td data-label="ARR（十億美元）">100 以上</td><td data-label="相對 100 B">基準</td></tr><tr><td data-label="情境">二手報導目標上緣</td><td data-label="ARR（十億美元）">110</td><td data-label="相對 100 B">+10%</td></tr></table>
+<ul><li>90 ÷ 100 − 1 = −10%，95 ÷ 100 − 1 = −5%，miss 幅度約一成以內。</li><li>若以 92.5 B 中點對 110 B 目標：92.5 ÷ 110 − 1 = −15.9%，落差才明顯放大。</li></ul>
+<p><strong>如何解讀：</strong>miss 的殺傷力取決於市場原本定價的是哪個數字；只差 5–10% 可能只是假期用量與口徑問題，差到 15% 以上才像需求轉弱。</p>
+<p class="meta">節目轉述研調（二手）；公開二手報導稱 11 月底約 89–91 B、目標 100–110 B，未經公司證實。</p>
+<h3>AI 曝險的恐怖平衡：指數裡有多少 AI</h3>
+<table><tr><th>市場</th><th>AI 相關比重（節目估計）</th><th>AI 部位跌 20% 的指數拖累</th></tr><tr><td data-label="市場">美股</td><td data-label="AI 相關比重（節目估計）">30–40%</td><td data-label="AI 部位跌 20% 的指數拖累">約 6–8 個百分點</td></tr><tr><td data-label="市場">台股</td><td data-label="AI 相關比重（節目估計）">50–60%</td><td data-label="AI 部位跌 20% 的指數拖累">約 10–12 個百分點</td></tr></table>
+<ul><li>35% × 20% = 7%，即美股中點情境拖累約 7 個百分點。</li><li>55% × 20% = 11%，即台股中點情境拖累約 11 個百分點。</li></ul>
+<p><strong>如何解讀：</strong>這解釋他為何不希望 Anthropic 直接爆炸：即使不持有個股，指數曝險也躲不掉，避險要先算組合的 AI 比重。</p>
+<p class="meta">美股三、四成以上、台股五、六成以上為節目估計（待查），下表為情境試算，非官方權重。</p>
+<h3>六萬塊的研究助理：Grok Ultra 年費攤提</h3>
+<table><tr><th>項目</th><th>金額</th><th>換算</th></tr><tr><td data-label="項目">年費（約）</td><td data-label="金額">NT$60,000</td><td data-label="換算">—</td></tr><tr><td data-label="項目">每月</td><td data-label="金額">NT$5,000</td><td data-label="換算">60,000 ÷ 12</td></tr><tr><td data-label="項目">每天</td><td data-label="金額">約 NT$164</td><td data-label="換算">60,000 ÷ 365</td></tr></table>
+<ul><li>60,000 ÷ 12 = 5,000 元／月。</li><li>若每月省下 10 小時研究時間，每小時成本 = 5,000 ÷ 10 = 500 元。</li></ul>
+<p><strong>如何解讀：</strong>對重度用戶這是便宜的研究助理，對輕度用戶則是奢侈品；hardcore 體驗不能直接推論大眾付費意願。</p>
+<p class="meta">節目說加總約六萬多台幣一年、實際新增支出較少；以下以六萬整數試算。</p>
+<h2>練習題</h2>
+<div class="box"><strong>1.</strong> 若 Anthropic 年底 ARR 實際為 93 B，市場原本定價 105 B，miss 幅度是多少？<br><strong>答：</strong>93 ÷ 105 − 1 = −11.4%，約 miss 一成多；還要再問口徑與假期效應，不能直接等同需求崩塌。</div>
+<div class="box"><strong>2.</strong> 你的組合有 50% 是 AI 相關部位，該部位跌 16%，其他部位不動，組合跌多少？若想把拖累降到 4% 以內，AI 比重最多多少？<br><strong>答：</strong>50% × 16% = 8%，組合跌 8%。要拖累 ≤4%：比重 × 16% ≤ 4%，比重 ≤ 25%。</div>
+<h2>後續追蹤</h2><table><tr><th>#</th><th>指標</th><th>門檻</th><th>到期</th><th>資料來源</th><th>節目觀點</th><th>信心</th></tr><tr><td data-label="#">1</td><td data-label="指標">Anthropic 年底 ARR 與 deClaude 實際取消量</td><td data-label="門檻">實際落在 100 B 以上＝抵制未傷收入；回到 90 B 以下＝miss 成真，要重估 Frontier Labs 定價權</td><td data-label="到期">公司下一次正式揭露或財報時</td><td data-label="資料來源">公司揭露／財報，社群聲量不算</td><td data-label="節目觀點">期待大 miss，但持有加移動停利</td><td data-label="信心">中低</td></tr><tr><td data-label="#">2</td><td data-label="指標">資安訂單傳導：網通廠與晶片廠營收</td><td data-label="門檻">實際落在連續兩季營收年增且法說提到資安／PQC 訂單＝傳導成立；回到只有股價漲、營收不動＝題材先行</td><td data-label="到期">接下來兩季財報與法說會</td><td data-label="資料來源">公司財報／法說會</td><td data-label="節目觀點">方向對，但題材已被全市場注意，初步回檔風險在附近</td><td data-label="信心">中</td></tr><tr><td data-label="#">3</td><td data-label="指標">open model 與巨頭接手遷移流量</td><td data-label="門檻">實際落在企業部署與開發者市佔上升＝權力平滑轉移；回到只有社群口號＝聲量未變現</td><td data-label="到期">未來一至兩季觀察</td><td data-label="資料來源">雲端與模型平台公開數據（二手需交叉）</td><td data-label="節目觀點">希望巨頭與 open model 收割 deClaude 流量</td><td data-label="信心">中低</td></tr><tr><td data-label="#">4</td><td data-label="指標">成長股 rolling P/E 相對價值股</td><td data-label="門檻">實際落在成長股估值修復且獲利跟上＝休息而非泡沫破裂；回到估值低但獲利下修＝便宜陷阱</td><td data-label="到期">下一季財報季</td><td data-label="資料來源">券商報告原文（待查）與指數估值數據</td><td data-label="節目觀點">盤不好時回到生活體驗驗證科技價值</td><td data-label="信心">低</td></tr></table>
+<h2>小測驗：答案與詳解</h2>
+<h3>1. 孟恭加入 deClaude 卻仍持有 Anthropic，理由是什麼？</h3><ul>
+<li><strong>答案：</strong>配置上缺了 Frontier Labs 會錯失 beta，像半導體不能沒有台積電；信仰低，所以用嚴格移動停利管理。</li>
+<li><strong>詳解：</strong>見主題一恐怖平衡名詞卡：持有是曝險管理，不是看好。</li>
+<li><strong>常見錯誤：</strong>把持有解讀成看好，或把停訂閱解讀成全面看空。</li>
+</ul>
+<h3>2. AES-256 等於 PQC 嗎？資安訂單傳導順序為何？</h3><ul>
+<li><strong>答案：</strong>不等於，AES-256 是對稱傳輸加密，PQC 換的是金鑰交換與簽章；傳導是企業→SI／方案商→網通／CPE→晶片。</li>
+<li><strong>詳解：</strong>見主題二 AES-256 名詞卡與傳導鏈結構圖。</li>
+<li><strong>常見錯誤：</strong>看到 AES-256 就當 PQC 概念，或跳過 SI 直接買最上游晶片。</li>
+</ul>
+<h3>3. 模型智慧能匯出後，護城河應該看什麼？</h3><ul>
+<li><strong>答案：</strong>看垂直整合、Domain Knowledge、資料庫與用戶信賴形成的遷移成本，單一功能與純模型交付最危險。</li>
+<li><strong>詳解：</strong>見主題三智慧匯出名詞卡與原句。</li>
+<li><strong>常見錯誤：</strong>把模型排行榜或個人愛用直接當護城河。</li>
+</ul>
+<h2>本集金句</h2><div class="box">越是把垂直整合包起來，一整套有 Domain Knowledge 的東西，它才會有最強大的競爭力。</div>
+<h2>資料來源與聲明</h2>
+<ul><li><a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/819a663c-e784-4af7-9bcb-0f4d80cc5a6b">SoundOn：Gooaye 股癌 EP725 | 🍰 集數頁面（2026-12-23）</a></li><li><a href="https://gooaye-notes.com/ep/725">gooaye-notes：股癌 EP725 重點整理（2026-12-23）（二手）</a></li><li><a href="https://www.sandbase.ai/blog/declaude-anthropic-pretraining-block-2026/">Sandbase：DeClaude Explained，Anthropic 預訓練研究限制與抵制背景（2026-12）（二手）</a></li><li><a href="https://cryptobriefing.com/anthropic-on-track-110-billion-arr/">CryptoBriefing：Anthropic ARR 約九十 B 與一百一十 B 目標報導（2026-12）（二手）</a></li><li><a href="https://statementdog.com/notes/pqc-b">財報狗：後量子密碼（PQC）概念股在賣什麼（2026-12-22）（二手）</a></li><li><a href="https://getrealpha.com/blog/gooaye-2026-12-19-ep724/">Realpha Blog：股癌 EP724 聽後心得（2026-12-20）（二手）</a></li></ul>
+<h3>待查事項</h3><ul><li>（待查）Anthropic 年底 ARR 九十至九十五 B、公司預期一百多 B 為節目轉述研調，公開二手報導數字相近但未經公司證實，deClaude 實際取消量無可驗證數字，隔天確認時查公司揭露與更多獨立筆記。</li><li>（待查）本集初版僅找到並實際打開一家獨立筆記（gooaye-notes），未達三家門檻；隔天確認需再找至少兩家獨立筆記逐家比對後彙整。</li><li>（待查）美股三、四成以上、台股五、六成以上與 AI 高度相關為節目估計，未查到官方權重口徑；成長股 rolling P/E 低於價值股為轉述海外券商報告，未見原文。</li><li>（待查）黃仁勳買 Hugging Face、民主黨議員貼文等政治敘事為主持人轉述，未逐一查證原文，講義僅呈現其觀點不作事實認定。</li></ul>
+<p>本講義為產業學習整理，內容包含節目觀點、公開資料與整理者推估，不構成任何投資建議；公司地圖與追蹤清單不是買賣名單。</p>
+<script>(function(){var b=document.getElementById('theme-toggle');function label(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀️ 淺色':'🌙 深色';b.setAttribute('aria-pressed',d?'true':'false');}label();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';var n=d?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('gooaye-theme',n);}catch(e){}label();});})();</script>
+<script>(function(){var levels=['small','medium','large','xlarge'],labels=['小','中','大','特大'];var cur=document.documentElement.getAttribute('data-font');var i=levels.indexOf(cur);if(i<0)i=1;var minus=document.getElementById('font-minus'),plus=document.getElementById('font-plus'),label=document.getElementById('font-label');function apply(){document.documentElement.setAttribute('data-font',levels[i]);label.textContent=labels[i];minus.disabled=i===0;plus.disabled=i===levels.length-1;try{localStorage.setItem('random-notes-font',levels[i]);}catch(e){}}minus.addEventListener('click',function(){if(i>0){i--;apply();}});plus.addEventListener('click',function(){if(i<levels.length-1){i++;apply();}});apply();})();</script>
+</body></html>
